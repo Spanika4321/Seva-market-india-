@@ -27,12 +27,11 @@ jobs:
       - name: Report debug errors as annotations
         if: failure()
         run: |
-          grep -E "e: |error:|Error:" build_log.txt | head -20 | while read -r line; do
+          grep -E "e: |error:|Error:" build_log.txt | grep -v "^\s*at \|Caused by\|WorkExecutionException\|TaskExecutionException\|CompilationErrorException" | head -12 | while read -r line; do
             echo "::error::${line:0:380}"
           done
-          echo "--- tail ---"
-          tail -n 15 build_log.txt | while read -r line; do
-            echo "::error::${line:0:380}"
+          grep -E "^e: " build_log.txt | head -12 | while read -r line; do
+            echo "::error::KOTLIN ${line:0:360}"
           done
 
       - name: Build release APK
@@ -42,12 +41,11 @@ jobs:
       - name: Report release errors as annotations
         if: failure()
         run: |
-          grep -E "e: |error:|Error:" release_log.txt | head -20 | while read -r line; do
+          grep -E "e: |error:|Error:" release_log.txt | grep -v "^\s*at \|Caused by\|WorkExecutionException\|TaskExecutionException\|CompilationErrorException" | head -12 | while read -r line; do
             echo "::error::${line:0:380}"
           done
-          echo "--- tail ---"
-          tail -n 15 release_log.txt | while read -r line; do
-            echo "::error::${line:0:380}"
+          grep -E "^e: " release_log.txt | head -12 | while read -r line; do
+            echo "::error::KOTLIN ${line:0:360}"
           done
 
       - name: Upload debug APK
