@@ -6,6 +6,7 @@ import androidx.fragment.app.Fragment
 import com.foodrescueindia.app.R
 import com.foodrescueindia.app.data.SessionManager
 import com.foodrescueindia.app.databinding.ActivityMainBinding
+import com.foodrescueindia.app.model.Role
 import com.foodrescueindia.app.model.User
 import com.foodrescueindia.app.ui.screens.DiscoverFragment
 import com.foodrescueindia.app.ui.screens.HomeFragment
@@ -29,7 +30,7 @@ class MainActivity : AppCompatActivity() {
         setContentView(binding.root)
 
         sessionUser = SessionManager.get(this).get() ?: User(
-            name = "Friend", email = "", phone = "", city = "Chennai"
+            name = "Friend", email = "", phone = "", city = "Chennai", role = Role.DONOR
         )
 
         binding.bottomNav.setOnItemSelectedListener { item ->
