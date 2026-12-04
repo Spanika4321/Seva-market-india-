@@ -87,7 +87,6 @@ class DiscoverFragment : Fragment() {
                 dp(16), dp(9), dp(16), dp(9)
             )
             chip.textSize = 12.5f
-            chip.typeface = null
             chip.setOnClickListener {
                 activeFilter = filter
                 buildFilterChips()

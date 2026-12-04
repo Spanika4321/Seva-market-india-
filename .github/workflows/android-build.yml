@@ -21,10 +21,24 @@ jobs:
           java-version: '17'
 
       - name: Build debug APK
-        run: ./gradlew assembleDebug --stacktrace --no-daemon
+        run: ./gradlew assembleDebug --stacktrace --no-daemon 2>&1 | tee build_log.txt
+
+      - name: Report errors as annotations
+        if: failure()
+        run: |
+          grep -E "^e: |error:|FAILURE:|What went wrong|Caused by:|> " build_log.txt | head -30 | while read -r line; do
+            echo "::error::${line:0:380}"
+          done
 
       - name: Build release APK
-        run: ./gradlew assembleRelease --stacktrace --no-daemon
+        run: ./gradlew assembleRelease --stacktrace --no-daemon 2>&1 | tee release_log.txt
+
+      - name: Report release errors as annotations
+        if: failure()
+        run: |
+          grep -E "^e: |error:|FAILURE:|What went wrong|Caused by:|> " release_log.txt | head -30 | while read -r line; do
+            echo "::error::${line:0:380}"
+          done
 
       - name: Upload debug APK
         uses: actions/upload-artifact@v4
