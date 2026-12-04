@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme: FOOD RESCUE INDIA (green &amp; white, premium) -->
+    <style name="Theme.FoodRescueIndia" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/pri_green</item>
+        <item name="colorPrimaryDark">@color/pri_green_dark</item>
+        <item name="colorOnPrimary">@color/on_pri</item>
+        <item name="colorPrimaryContainer">@color/acc_green_pale</item>
+        <item name="colorOnPrimaryContainer">@color/pri_green_dark</item>
+        <item name="colorSecondary">@color/acc_green</item>
+        <item name="colorOnSecondary">@color/on_pri</item>
+        <item name="colorSecondaryContainer">@color/acc_green_pale</item>
+        <item name="colorOnSecondaryContainer">@color/pri_green_dark</item>
+        <item name="colorTertiary">@color/amber</item>
+        <item name="colorOnTertiary">@color/on_pri</item>
+        <item name="colorError">@color/danger</item>
+        <item name="colorOnError">@color/on_pri</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="colorSurfaceVariant">@color/surface_soft</item>
+        <item name="colorOnSurfaceVariant">@color/ink_muted</item>
+        <item name="colorOutline">@color/stroke</item>
+        <item name="android:colorBackground">@color/cream</item>
+        <item name="colorBackgroundFloating">@color/surface</item>
+        <item name="android:statusBarColor">@color/pri_green_dark</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:textColorPrimary">@color/ink</item>
+        <item name="android:textColorSecondary">@color/ink_muted</item>
+        <item name="android:textColorHint">@color/ink_faint</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="textInputStyle">@style/Widget.FoodRescue.TextField</item>
+        <item name="materialButtonStyle">@style/Widget.FoodRescue.Button</item>
+        <item name="bottomNavigationStyle">@style/Widget.FoodRescue.BottomNav</item>
+        <item name="toolbarStyle">@style/Widget.FoodRescue.Toolbar</item>
+        <item name="chipStyle">@style/Widget.FoodRescue.Chip</item>
+    </style>
+
+    <!-- Splash: deep green fullscreen -->
+    <style name="Theme.FoodRescueIndia.Splash">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:statusBarColor">@color/pri_green_dark</item>
+        <item name="android:navigationBarColor">@color/pri_green_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
+    </style>
+
+    <!-- Typography -->
+    <style name="TextAppearance.FoodRescue.Display" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="fontFamily">@font/inter_extrabold</item>
+        <item name="android:fontFamily">@font/inter_extrabold</item>
+        <item name="android:textSize">34sp</item>
+        <item name="android:textColor">@color/pri_green_dark</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="TextAppearance.FoodRescue.Headline" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="fontFamily">@font/inter_bold</item>
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/ink</item>
+    </style>
+
+    <style name="TextAppearance.FoodRescue.Title" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textColor">@color/ink</item>
+    </style>
+
+    <style name="TextAppearance.FoodRescue.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">14.5sp</item>
+        <item name="android:textColor">@color/ink_muted</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+    </style>
+
+    <style name="TextAppearance.FoodRescue.Label" parent="TextAppearance.Material3.LabelMedium">
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:letterSpacing">0.06</item>
+        <item name="android:textColor">@color/ink_muted</item>
+    </style>
+
+    <!-- Components -->
+    <style name="Widget.FoodRescue.Button" parent="Widget.Material3.Button">
+        <item name="android:textSize">15.5sp</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="android:paddingLeft">24dp</item>
+        <item name="android:paddingRight">24dp</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textColor">@color/on_pri</item>
+        <item name="backgroundTint">@color/pri_green</item>
+        <item name="rippleColor">@color/pri_green_dark</item>
+    </style>
+
+    <style name="Widget.FoodRescue.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textSize">15.5sp</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="strokeColor">@color/pri_green</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="android:textColor">@color/pri_green</item>
+        <item name="rippleColor">@color/acc_green_pale</item>
+    </style>
+
+    <style name="Widget.FoodRescue.TextField" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="boxStrokeColor">@color/text_field_stroke</item>
+        <item name="hintTextColor">@color/pri_green</item>
+        <item name="boxStrokeWidth">1.5dp</item>
+        <item name="boxBackgroundColor">@color/surface</item>
+    </style>
+
+    <style name="Widget.FoodRescue.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@color/surface</item>
+        <item name="itemIconTint">@color/bottom_nav_item</item>
+        <item name="itemTextColor">@color/bottom_nav_item</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.FoodRescue.BottomNav.Indicator</item>
+        <item name="android:elevation">12dp</item>
+        <item name="labelVisibilityMode">labeled</item>
+    </style>
+
+    <style name="Widget.FoodRescue.BottomNav.Indicator">
+        <item name="android:color">@color/acc_green_pale</item>
+    </style>
+
+    <style name="Widget.FoodRescue.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/surface</item>
+        <item name="titleTextAppearance">@style/TextAppearance.FoodRescue.Title</item>
+        <item name="subtitleTextAppearance">@style/TextAppearance.FoodRescue.Label</item>
+    </style>
+
+    <style name="Widget.FoodRescue.Chip" parent="Widget.Material3.Chip.Suggestion">
+        <item name="chipBackgroundColor">@color/surface_soft</item>
+        <item name="android:textColor">@color/ink_muted</item>
+        <item name="chipStrokeColor">@color/stroke</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipCornerRadius">20dp</item>
+        <item name="android:textSize">12.5sp</item>
+    </style>
+
+    <style name="Widget.FoodRescue.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="Widget.FoodRescue.Badge" parent="">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">11.5sp</item>
+        <item name="android:letterSpacing">0.04</item>
+    </style>
+</resources>

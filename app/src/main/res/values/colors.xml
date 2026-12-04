@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FOOD RESCUE INDIA - brand palette: deep green / fresh green / cream -->
+<resources>
+    <!-- Brand core -->
+    <color name="pri_green_dark">#0B4A33</color>
+    <color name="pri_green">#0E5E40</color>
+    <color name="pri_green_light">#1C7A56</color>
+    <color name="acc_green">#2FAE68</color>
+    <color name="acc_green_light">#7ED9A7</color>
+    <color name="acc_green_pale">#DFF2E6</color>
+
+    <!-- Warm neutrals -->
+    <color name="cream">#FAF7F0</color>
+    <color name="cream_dark">#F3EEE3</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_soft">#F6F8F5</color>
+    <color name="ink">#15241B</color>
+    <color name="ink_muted">#5C6B61</color>
+    <color name="ink_faint">#8C978F</color>
+    <color name="stroke">#E4E9E3</color>
+
+    <!-- Accents / semantic -->
+    <color name="amber">#E9A23B</color>
+    <color name="amber_light">#FBEBD2</color>
+    <color name="tomato">#E05B4B</color>
+    <color name="tomato_light">#FADCd7</color>
+    <color name="on_pri">#FFFFFF</color>
+    <color name="success">#2FAE68</color>
+    <color name="success_pale">#DFF2E6</color>
+    <color name="warning">#E9A23B</color>
+    <color name="warning_pale">#FBEBD2</color>
+    <color name="danger">#D64545</color>
+    <color name="danger_pale">#FADDDD</color>
+    <color name="info">#2C6FBF</color>
+    <color name="info_pale">#DCE9F8</color>
+    <color name="verified">#2FAE68</color>
+
+    <!-- Splash -->
+    <color name="splash_bg">#0E5E40</color>
+</resources>

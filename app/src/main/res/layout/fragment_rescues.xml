@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/textTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="22dp"
+        android:layout_marginEnd="22dp"
+        android:layout_marginTop="26dp"
+        android:text="@string/rescues_title"
+        android:textAppearance="@style/TextAppearance.FoodRescue.Display"
+        android:textSize="26sp"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/textSub"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="22dp"
+        android:layout_marginEnd="22dp"
+        android:layout_marginTop="4dp"
+        android:text="@string/rescues_sub"
+        android:textAppearance="@style/TextAppearance.FoodRescue.Body"
+        app:layout_constraintTop_toBottomOf="@id/textTitle" />
+
+    <HorizontalScrollView
+        android:id="@+id/statusChipScroll"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:clipToPadding="false"
+        android:paddingStart="22dp"
+        android:paddingEnd="22dp"
+        android:scrollbars="none"
+        app:layout_constraintTop_toBottomOf="@id/textSub">
+
+        <LinearLayout
+            android:id="@+id/statusChipRow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" />
+    </HorizontalScrollView>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerRescues"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="6dp"
+        android:clipToPadding="false"
+        android:paddingStart="22dp"
+        android:paddingEnd="22dp"
+        android:paddingBottom="16dp"
+        app:layout_constraintTop_toBottomOf="@id/statusChipScroll"
+        app:layout_constraintBottom_toBottomOf="parent"
+        tools:itemCount="4"
+        tools:listitem="@layout/item_donation" />
+
+    <TextView
+        android:id="@+id/textEmpty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="22dp"
+        android:background="@drawable/bg_card_soft"
+        android:gravity="center"
+        android:padding="28dp"
+        android:text="@string/rescues_empty"
+        android:textAppearance="@style/TextAppearance.FoodRescue.Body"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/statusChipScroll"
+        tools:visibility="visible" />
+</androidx.constraintlayout.widget.ConstraintLayout>

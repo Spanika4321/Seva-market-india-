@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============ APP IDENTITY ============ -->
+    <string name="app_name">Food Rescue India</string>
+    <string name="brand_name">FOOD RESCUE INDIA</string>
+    <string name="brand_tagline">Save Food. Share Hope.</string>
+    <string name="app_description">A community-powered food rescue platform that connects restaurants, bakeries, caterers and event organizers with verified NGOs, community kitchens and volunteers to rescue surplus food and deliver it to people who need it.</string>
+
+    <!-- ============ SPLASH ============ -->
+    <string name="splash_powered_by">A community-powered movement</string>
+    <string name="splash_loading">Preparing hope…</string>
+
+    <!-- ============ ONBOARDING ============ -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Continue</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_1_title">Rescue Surplus Food</string>
+    <string name="onboarding_1_body">Restaurants, bakeries, caterers and event organizers post surplus food in seconds instead of letting good food go to waste.</string>
+    <string name="onboarding_2_title">Find Food Nearby</string>
+    <string name="onboarding_2_body">Verified NGOs and community kitchens discover nearby rescue listings on a live map-style feed, sorted by pickup window and distance.</string>
+    <string name="onboarding_3_title">Deliver With Volunteers</string>
+    <string name="onboarding_3_body">Volunteers pick up and hand over food with simple verification codes, keeping every rescue safe, tracked and accountable.</string>
+    <string name="onboarding_4_title">Track Your Impact</string>
+    <string name="onboarding_4_body">Watch meals rescued, kilograms of food saved and CO₂ emissions avoided grow with every completed rescue.</string>
+
+    <!-- ============ AUTH ============ -->
+    <string name="auth_welcome_title">Welcome to\nFOOD RESCUE INDIA</string>
+    <string name="auth_welcome_sub">Save Food. Share Hope.</string>
+    <string name="auth_login_title">Welcome back</string>
+    <string name="auth_login_sub">Sign in to continue rescuing food</string>
+    <string name="auth_register_title">Create your account</string>
+    <string name="auth_register_sub">Join India\'s food rescue movement</string>
+    <string name="auth_field_name">Full name</string>
+    <string name="auth_field_email">Email address</string>
+    <string name="auth_field_phone">Mobile number</string>
+    <string name="auth_field_password">Password</string>
+    <string name="auth_field_confirm_password">Confirm password</string>
+    <string name="auth_field_city">City</string>
+    <string name="auth_choose_role">I want to join as</string>
+    <string name="auth_hint_password">Minimum 6 characters</string>
+    <string name="auth_btn_login">Sign In</string>
+    <string name="auth_btn_register">Create Account</string>
+    <string name="auth_no_account">New here?</string>
+    <string name="auth_link_register">Create an account</string>
+    <string name="auth_have_account">Already have an account?</string>
+    <string name="auth_link_login">Sign In</string>
+    <string name="auth_demo_note">Demo mode: no real backend needed. Any valid email and password works.</string>
+    <string name="auth_error_email">Please enter a valid email address</string>
+    <string name="auth_error_password">Password must be at least 6 characters</string>
+    <string name="auth_error_name">Please enter your full name</string>
+    <string name="auth_error_phone">Please enter a valid 10-digit mobile number</string>
+    <string name="auth_error_confirm">Passwords do not match</string>
+    <string name="auth_error_city">Please enter your city</string>
+    <string name="auth_error_role">Please choose a role</string>
+    <string name="auth_success_login">Welcome back!</string>
+    <string name="auth_success_register">Account created. Welcome aboard!</string>
+
+    <!-- ============ ROLES ============ -->
+    <string name="role_donor">Food Donor</string>
+    <string name="role_donor_desc">Share surplus food from your restaurant, bakery, canteen, catered event or home function.</string>
+    <string name="role_receiver">NGO / Food Receiver</string>
+    <string name="role_receiver_desc">Find and claim nearby surplus food for your NGO, shelter or community kitchen.</string>
+    <string name="role_volunteer">Volunteer</string>
+    <string name="role_volunteer_desc">Pick up and deliver rescued food between donors and receivers in your city.</string>
+    <string name="role_admin">Admin</string>
+    <string name="role_admin_desc">Verify NGOs, monitor rescues and keep the community safe.</string>
+
+    <!-- ============ BOTTOM NAV ============ -->
+    <string name="nav_home">Home</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_rescues">Rescues</string>
+    <string name="nav_impact">Impact</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- ============ HOME / DASHBOARD ============ -->
+    <string name="home_greeting">Namaste, %1$s</string>
+    <string name="home_greeting_sub">Ready to rescue some food today?</string>
+    <string name="home_title_donor">Donor Dashboard</string>
+    <string name="home_title_receiver">NGO Dashboard</string>
+    <string name="home_title_volunteer">Volunteer Dashboard</string>
+    <string name="home_title_admin">Admin Dashboard</string>
+    <string name="home_stat_meals">Meals rescued</string>
+    <string name="home_stat_kg">Food saved (kg)</string>
+    <string name="home_stat_co2">CO₂ avoided (kg)</string>
+    <string name="home_stat_active">Active rescues</string>
+    <string name="home_section_quick_actions">Quick actions</string>
+    <string name="home_action_new_donation">Post Surplus Food</string>
+    <string name="home_action_nearby">Nearby Food</string>
+    <string name="home_action_safety">Food Safety Checklist</string>
+    <string name="home_action_history">Donation History</string>
+    <string name="home_action_verify">Verify NGO</string>
+    <string name="home_action_pickups">My Pickups</string>
+    <string name="home_section_live">Live rescue feed</string>
+    <string name="home_empty_feed">No food rescue listings yet.\nBe the first hero — post surplus food!</string>
+    <string name="home_section_recent">Recent activity</string>
+    <string name="home_empty_activity">Your rescue history will appear here.</string>
+
+    <!-- ============ DONATIONS ============ -->
+    <string name="donation_new_title">Post Surplus Food</string>
+    <string name="donation_new_sub">Fill in the details — a nearby NGO can claim it in minutes.</string>
+    <string name="donation_field_title">Food title</string>
+    <string name="donation_hint_title">e.g. Fresh veg biryani — 40 boxes</string>
+    <string name="donation_field_description">Description</string>
+    <string name="donation_hint_description">What is the food? How is it packed?</string>
+    <string name="donation_field_category">Food category</string>
+    <string name="donation_field_quantity">Quantity (approx.)</string>
+    <string name="donation_hint_quantity">e.g. 40 meals / 12 kg</string>
+    <string name="donation_field_fresh_until">Fresh until</string>
+    <string name="donation_hint_fresh_until">Best-before date &amp; time</string>
+    <string name="donation_field_pickup_window">Pickup window</string>
+    <string name="donation_field_pickup_address">Pickup address</string>
+    <string name="donation_hint_pickup_address">Restaurant, bakery or event venue address</string>
+    <string name="donation_field_city">City</string>
+    <string name="donation_field_contact">Contact person</string>
+    <string name="donation_hint_contact">Name and phone number</string>
+    <string name="donation_btn_post">Post Food Donation</string>
+    <string name="donation_success">Food posted! NGOs nearby have been notified.</string>
+    <string name="donation_error_title">Please give your food a title</string>
+    <string name="donation_error_quantity">Please describe the quantity</string>
+    <string name="donation_error_address">Please enter the pickup address</string>
+    <string name="donation_error_contact">Please enter a contact person and number</string>
+
+    <!-- Categories -->
+    <string name="cat_cooked">Cooked Meals</string>
+    <string name="cat_bakery">Bakery &amp; Sweets</string>
+    <string name="cat_fruits">Fruits &amp; Vegetables</string>
+    <string name="cat_packaged">Packaged Food</string>
+    <string name="cat_beverages">Beverages</string>
+    <string name="cat_grains">Grains &amp; Staples</string>
+    <string name="cat_event">Event Leftovers</string>
+    <string name="cat_other">Other</string>
+
+    <!-- Status -->
+    <string name="status_available">Available</string>
+    <string name="status_claimed">Claimed</string>
+    <string name="status_picked_up">Picked Up</string>
+    <string name="status_delivered">Delivered</string>
+    <string name="status_expired">Expired</string>
+    <string name="status_cancelled">Cancelled</string>
+
+    <!-- ============ DISCOVERY ============ -->
+    <string name="discover_title">Discover Food</string>
+    <string name="discover_sub">Surplus food waiting to be rescued near you</string>
+    <string name="discover_search_hint">Search food, area or category…</string>
+    <string name="discover_filter_all">All</string>
+    <string name="discover_filter_veg">Vegetarian</string>
+    <string name="discover_filter_today">Pickup today</string>
+    <string name="discover_filter_nearby">Nearby first</string>
+    <string name="discover_empty">No rescue listings match.\nTry another category or clear the filters.</string>
+    <string name="discover_kms_away">%1$s km away</string>
+
+    <!-- ============ DETAIL ============ -->
+    <string name="detail_title">Food Details</string>
+    <string name="detail_posted_by">Posted by</string>
+    <string name="detail_quantity">Quantity</string>
+    <string name="detail_fresh_until">Fresh until</string>
+    <string name="detail_pickup">Pickup</string>
+    <string name="detail_pickup_window_value">Pickup before %1$s</string>
+    <string name="detail_contact">Contact</string>
+    <string name="detail_safety">Food safety checklist</string>
+    <string name="detail_btn_claim">Claim This Food</string>
+    <string name="detail_btn_volunteer">Volunteer to Deliver</string>
+    <string name="detail_btn_cancel">Cancel claim</string>
+    <string name="detail_btn_confirm_pickup">Confirm Pickup</string>
+    <string name="detail_btn_confirm_delivery">Confirm Delivery</string>
+    <string name="detail_claimed_by">Claimed by</string>
+    <string name="detail_volunteer">Volunteer</string>
+    <string name="detail_claim_success">Food claimed! Please coordinate pickup with the donor.</string>
+    <string name="detail_volunteer_success">You are the delivery volunteer. Thank you!</string>
+    <string name="detail_pickup_success">Pickup confirmed at donor location.</string>
+    <string name="detail_delivery_success">Delivery completed. Hope delivered! 🌱</string>
+    <string name="detail_verification_code">Pickup verification code</string>
+    <string name="detail_waiting_ngo">Waiting for an NGO to claim this food</string>
+    <string name="detail_waiting_volunteer">Waiting for a pickup volunteer</string>
+    <string name="detail_pickup_code_prompt">Enter the 4-digit pickup code shown to the donor and NGO</string>
+    <string name="detail_wrong_code">That code doesn\'t match. Please check and try again.</string>
+    <string name="detail_cancelled">Donation cancelled.</string>
+
+    <!-- ============ RESCUES / HISTORY ============ -->
+    <string name="rescues_title">My Rescues</string>
+    <string name="rescues_sub">Every rescue you have been part of</string>
+    <string name="rescues_empty">No rescues yet.\nClaim nearby food or post your first donation!</string>
+    <string name="history_title">Donation History</string>
+    <string name="history_empty">No donations posted yet.</string>
+
+    <!-- ============ SAFETY CHECKLIST ============ -->
+    <string name="safety_title">Food Safety Checklist</string>
+    <string name="safety_sub">Confirm these points before handing over or accepting food</string>
+    <string name="safety_item_1">Food is freshly prepared or packaged and unopened</string>
+    <string name="safety_item_2">Food has not been kept at room temperature for more than 2–3 hours</string>
+    <string name="safety_item_3">Packaging is intact, sealed and hygienic</string>
+    <string name="safety_item_4">No signs of spoilage — smell, texture and colour are normal</string>
+    <string name="safety_item_5">Allergen information is shared with the receiver</string>
+    <string name="safety_item_6">Cold food stays cold, hot food stays hot until handover</string>
+    <string name="safety_confirm_all">Please confirm all safety points</string>
+    <string name="safety_btn_confirm">All Checked — Proceed</string>
+    <string name="safety_confirmed_toast">Food safety checklist confirmed ✓</string>
+    <string name="safety_footer">If any point fails, please do not rescue the food. When in doubt, throw it out.</string>
+
+    <!-- ============ NGO VERIFICATION (ADMIN) ============ -->
+    <string name="verify_title">NGO Verification</string>
+    <string name="verify_sub">Review and verify NGO partners</string>
+    <string name="verify_empty">No NGOs waiting for verification.</string>
+    <string name="verify_btn_approve">Verify NGO</string>
+    <string name="verify_btn_reject">Reject</string>
+    <string name="verify_approved_toast">NGO verified ✓</string>
+    <string name="verify_rejected_toast">NGO application rejected</string>
+    <string name="verify_field_reg_no">NGO registration number</string>
+    <string name="verify_field_doc">Registration document</string>
+    <string name="verify_field_contact_person">Contact person</string>
+    <string name="verify_field_kitchen">Community kitchen address</string>
+    <string name="verify_pending">Pending review</string>
+    <string name="verify_badge_verified">Verified NGO</string>
+
+    <!-- ============ IMPACT ============ -->
+    <string name="impact_title">Impact Tracker</string>
+    <string name="impact_sub">Your rescue footprint so far</string>
+    <string name="impact_meals">Meals rescued</string>
+    <string name="impact_kg">Food saved</string>
+    <string name="impact_co2">CO₂ emissions avoided</string>
+    <string name="impact_rescues">Completed rescues</string>
+    <string name="impact_people">People fed</string>
+    <string name="impact_kg_value">%1$s kg</string>
+    <string name="impact_co2_value">%1$s kg</string>
+    <string name="impact_equivalence">That\'s roughly %1$s meals — food that would have gone to waste.</string>
+    <string name="impact_empty_title">Your impact story starts here</string>
+    <string name="impact_empty_body">Complete your first food rescue and watch this page fill with hope.</string>
+    <string name="impact_weekly">This week</string>
+    <string name="impact_monthly">This month</string>
+    <string name="impact_all_time">All time</string>
+    <string name="impact_weekly_summary">%1$s rescues completed this week — %2$s meals rescued.</string>
+    <string name="impact_weekly_goal">%1$s meals towards your weekly goal of %2$s</string>
+
+    <!-- ============ PROFILE ============ -->
+    <string name="profile_title">My Profile</string>
+    <string name="profile_edit">Edit</string>
+    <string name="profile_section_about">About Food Rescue India</string>
+    <string name="profile_section_settings">Settings</string>
+    <string name="profile_section_role">My role</string>
+    <string name="profile_item_history">Donation history</string>
+    <string name="profile_item_safety">Food safety checklist</string>
+    <string name="profile_item_notifications">Notifications</string>
+    <string name="profile_item_city">City</string>
+    <string name="profile_item_language">Language</string>
+    <string name="profile_item_about">About the app</string>
+    <string name="profile_btn_logout">Sign Out</string>
+    <string name="profile_logout_toast">Signed out. See you soon!</string>
+    <string name="profile_share_text">Food Rescue India — Save Food. Share Hope. Join me in rescuing surplus food and delivering it to people who need it.</string>
+    <string name="profile_member_since">Member since %1$s</string>
+    <string name="profile_verified">Verified</string>
+    <string name="profile_save">Save Changes</string>
+    <string name="profile_saved">Profile updated ✓</string>
+
+    <!-- ============ ABOUT ============ -->
+    <string name="about_title">About</string>
+    <string name="about_heading">FOOD RESCUE INDIA</string>
+    <string name="about_tagline">Save Food. Share Hope.</string>
+    <string name="about_body">Food Rescue India is a community-powered food rescue platform that connects restaurants, bakeries, caterers and event organizers with verified NGOs, community kitchens and volunteers to rescue surplus food and deliver it to people who need it.</string>
+    <string name="about_mission_title">Our mission</string>
+    <string name="about_mission_body">No good food should reach the dustbin while anyone sleeps hungry. We make rescuing surplus food simple, safe and verifiable — one pickup at a time.</string>
+    <string name="about_how_title">How it works</string>
+    <string name="about_how_1">Donors post surplus food with pickup details.</string>
+    <string name="about_how_2">Verified NGOs claim the food that fits their kitchen.</string>
+    <string name="about_how_3">Volunteers pick up and deliver with verification codes.</string>
+    <string name="about_how_4">Everyone tracks meals rescued and CO₂ avoided.</string>
+    <string name="about_values_title">What we stand for</string>
+    <string name="about_value_1">Zero waste, zero hunger</string>
+    <string name="about_value_2">Verified and accountable partners</string>
+    <string name="about_value_3">Food safety first, always</string>
+    <string name="about_value_4">Free for every community</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_made_in">Made with care in India 🇮🇳</string>
+    <string name="about_contact_title">Reach us</string>
+    <string name="about_contact_email">hello@foodrescueindia.org</string>
+
+    <!-- ============ NOTIFICATIONS (in-app) ============ -->
+    <string name="notif_channel_rescues">Rescue updates</string>
+    <string name="notif_channel_rescues_desc">Updates about food you posted, claimed or volunteered for</string>
+    <string name="notif_new_claim">Your food was claimed!</string>
+    <string name="notif_new_donation">New food nearby</string>
+
+    <!-- ============ MISC ============ -->
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_save">Save</string>
+    <string name="action_share">Share</string>
+    <string name="action_call">Call</string>
+    <string name="action_view_all">View all</string>
+    <string name="action_see_details">See details</string>
+    <string name="today">Today</string>
+    <string name="veg_only">Veg</string>
+    <string name="time_left">%1$s left</string>
+    <string name="hours">hours</string>
+    <string name="minutes">min</string>
+    <string name="soon">soon</string>
+    <string name="cd_app_logo">Food Rescue India logo</string>
+    <string name="cd_hero_illustration">Volunteers sharing rescued food</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_search">Search rescue listings</string>
+    <string name="cd_status_badge">Donation status badge</string>
+</resources>
