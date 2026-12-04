@@ -28,6 +28,14 @@ and deliver it to people who need it.
 3. **Volunteer** — pickups and delivery between donors and receivers
 4. **Admin** — NGO verification queue, community monitoring and full rescue oversight
 
+## 🌐 Web App (PWA → APK)
+
+A complete **mobile-first web app version** lives in [`webapp/`](webapp/) — same branding,
+same features, fully offline-capable (PWA + service worker). Run it with
+`cd webapp && python3 -m http.server 8080` or host it on GitHub Pages, then wrap it into an
+APK with PWA Builder / WebIntoApp / AppsGeyser — step-by-step Hinglish guide:
+[`webapp/README.md`](webapp/README.md).
+
 ## 🎨 Design
 
 An original premium **green-and-white** design system built on Material 3:
