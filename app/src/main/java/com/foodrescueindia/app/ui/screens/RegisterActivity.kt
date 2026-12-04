@@ -12,7 +12,7 @@ import com.foodrescueindia.app.data.SessionManager
 import com.foodrescueindia.app.databinding.ActivityRegisterBinding
 import com.foodrescueindia.app.model.Role
 import com.foodrescueindia.app.model.User
-import com.foodrescueindia.app.toast
+import com.foodrescueindia.app.ui.common.toast
 import com.foodrescueindia.app.ui.common.hideKeyboard
 
 /**

@@ -8,8 +8,8 @@ import androidx.fragment.app.Fragment
 import com.foodrescueindia.app.R
 import com.foodrescueindia.app.data.DataStore
 import com.foodrescueindia.app.databinding.FragmentImpactBinding
-import com.foodrescueindia.app.toKgString
-import com.foodrescueindia.app.toLocaleString
+import com.foodrescueindia.app.ui.common.toKgString
+import com.foodrescueindia.app.ui.common.toLocaleString
 import com.foodrescueindia.app.ui.common.StatCardView
 
 /**

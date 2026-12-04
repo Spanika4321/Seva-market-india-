@@ -17,12 +17,12 @@ import com.foodrescueindia.app.R
 import com.foodrescueindia.app.data.DataStore
 import com.foodrescueindia.app.data.SessionManager
 import com.foodrescueindia.app.databinding.ActivityDonationDetailBinding
-import com.foodrescueindia.app.formatDateTime
-import com.foodrescueindia.app.formatTime
+import com.foodrescueindia.app.ui.common.formatDateTime
+import com.foodrescueindia.app.ui.common.formatTime
 import com.foodrescueindia.app.model.Donation
 import com.foodrescueindia.app.model.DonationStatus
 import com.foodrescueindia.app.model.Role
-import com.foodrescueindia.app.toast
+import com.foodrescueindia.app.ui.common.toast
 import com.foodrescueindia.app.ui.common.hideKeyboard
 import com.foodrescueindia.app.ui.common.timeLeftText
 import com.google.android.material.dialog.MaterialAlertDialogBuilder

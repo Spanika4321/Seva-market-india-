@@ -9,7 +9,7 @@ import androidx.core.content.ContextCompat
 import androidx.core.content.res.ResourcesCompat
 import com.foodrescueindia.app.R
 import com.foodrescueindia.app.databinding.ActivitySafetyChecklistBinding
-import com.foodrescueindia.app.toast
+import com.foodrescueindia.app.ui.common.toast
 
 /**
  * Standalone food safety checklist — required reading for every rescue.

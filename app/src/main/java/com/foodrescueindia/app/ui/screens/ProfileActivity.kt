@@ -7,7 +7,7 @@ import com.foodrescueindia.app.data.DataStore
 import com.foodrescueindia.app.data.SessionManager
 import com.foodrescueindia.app.databinding.ActivityProfileEditBinding
 import com.foodrescueindia.app.model.User
-import com.foodrescueindia.app.toast
+import com.foodrescueindia.app.ui.common.toast
 
 /**
  * Edit profile: name, mobile number and city.

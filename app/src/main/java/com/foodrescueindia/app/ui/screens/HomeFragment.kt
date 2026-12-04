@@ -13,10 +13,10 @@ import com.foodrescueindia.app.data.DataStore
 import com.foodrescueindia.app.databinding.FragmentHomeBinding
 import com.foodrescueindia.app.model.ImpactStats
 import com.foodrescueindia.app.model.Role
-import com.foodrescueindia.app.toKgString
-import com.foodrescueindia.app.toLocaleString
+import com.foodrescueindia.app.ui.common.toKgString
+import com.foodrescueindia.app.ui.common.toLocaleString
 import com.foodrescueindia.app.model.NgoVerifyStatus
-import com.foodrescueindia.app.toast
+import com.foodrescueindia.app.ui.common.toast
 import com.foodrescueindia.app.ui.common.DonationAdapter
 import com.foodrescueindia.app.ui.common.NgoVerifyAdapter
 import com.foodrescueindia.app.ui.common.StatCardView

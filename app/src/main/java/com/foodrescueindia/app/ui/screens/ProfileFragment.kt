@@ -10,8 +10,8 @@ import com.foodrescueindia.app.BuildConfig
 import com.foodrescueindia.app.R
 import com.foodrescueindia.app.data.SessionManager
 import com.foodrescueindia.app.databinding.FragmentProfileBinding
-import com.foodrescueindia.app.formatFullDate
-import com.foodrescueindia.app.toast
+import com.foodrescueindia.app.ui.common.formatFullDate
+import com.foodrescueindia.app.ui.common.toast
 
 /**
  * Profile screen: identity, role, quick links and sign out.

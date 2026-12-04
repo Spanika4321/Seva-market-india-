@@ -6,7 +6,7 @@ import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.RecyclerView
 import com.foodrescueindia.app.R
 import com.foodrescueindia.app.databinding.ItemActivityRowBinding
-import com.foodrescueindia.app.formatDayMonth
+import com.foodrescueindia.app.ui.common.formatDayMonth
 import com.foodrescueindia.app.model.Donation
 import com.foodrescueindia.app.model.DonationStatus
 
