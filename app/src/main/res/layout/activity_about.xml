@@ -46,7 +46,7 @@
                     <ImageView
                         android:layout_width="76dp"
                         android:layout_height="76dp"
-                        android:src="@drawable-nodpi/splash_logo"
+                        android:src="@drawable/splash_logo"
                         android:contentDescription="@string/cd_app_logo" />
 
                     <TextView

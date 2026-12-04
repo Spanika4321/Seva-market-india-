@@ -73,6 +73,7 @@ for extra in [os.path.join(ROOT, "AndroidManifest.xml"),
 
 # ---------------------------------------------------------------- 2. reference resolution
 REF = re.compile(r"@(string|color|drawable|mipmap|layout|menu|font|style)/([A-Za-z0-9_.]+)")
+BAD_QUAL_REF = re.compile(r"@(drawable|mipmap)-(nodpi|mdpi|hdpi|xhdpi|xxhdpi|xxxhdpi|anydpi[^/\s]*)/")
 skip_prefixes = ("android.",)
 platform_style = re.compile(r"^(Theme|Widget|TextAppearance)\.Material3?\b|^Theme\.AppCompat|^Platform\.Theme")
 referenced = {}
@@ -84,6 +85,11 @@ scan_files.append(os.path.join(ROOT, "AndroidManifest.xml"))
 for path in scan_files:
     with open(path, encoding="utf-8") as fh:
         content = fh.read()
+    for m in BAD_QUAL_REF.finditer(content):
+        errors.append(
+            f"Qualified resource reference {m.group(0)} in {os.path.basename(path)} "
+            "(use @drawable/... without the -nodpi qualifier)"
+        )
     for kind, name in REF.findall(content):
         referenced.setdefault(kind, set()).add(name)
 
