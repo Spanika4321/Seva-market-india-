@@ -1,0 +1,19 @@
+{
+  "name": "Food Rescue India",
+  "short_name": "FoodRescue",
+  "description": "A community-powered food rescue platform connecting restaurants, bakeries, caterers and event organizers with verified NGOs, community kitchens and volunteers to rescue surplus food.",
+  "lang": "en-IN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0E5E40",
+  "theme_color": "#0E5E40",
+  "categories": ["food", "social", "lifestyle"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

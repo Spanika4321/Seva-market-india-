@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Food Rescue India — Save Food. Share Hope.</title>
+<meta name="description" content="A community-powered food rescue platform connecting restaurants, bakeries, caterers and event organizers with verified NGOs, community kitchens and volunteers.">
+<meta name="theme-color" content="#0E5E40">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+<div id="app" class="app-shell">
+
+  <!-- ================= SPLASH ================= -->
+  <section id="view-splash" class="view view-splash">
+    <img class="splash-logo" src="./icons/icon-512.png" alt="Food Rescue India logo">
+    <div class="splash-brand">FOOD RESCUE INDIA</div>
+    <div class="splash-tagline">Save Food. Share Hope.</div>
+    <div class="splash-sub">A community-powered movement</div>
+    <div class="splash-loading">Preparing hope…</div>
+  </section>
+
+  <!-- ================= ONBOARDING ================= -->
+  <section id="view-onboarding" class="view hidden">
+    <header class="ob-top">
+      <span class="ob-brand">FOOD RESCUE INDIA</span>
+      <button class="link-btn" data-action="ob-skip">Skip</button>
+    </header>
+    <div id="obSlides" class="ob-slides"></div>
+    <div id="obDots" class="ob-dots"></div>
+    <div class="ob-actions">
+      <button id="obNext" class="btn btn-primary" data-action="ob-next">Continue</button>
+    </div>
+  </section>
+
+  <!-- ================= AUTH ================= -->
+  <section id="view-auth" class="view hidden">
+    <div class="auth-wrap">
+
+      <div id="panel-login">
+        <img class="auth-logo" src="./icons/icon-192.png" alt="Food Rescue India logo">
+        <h1 class="display">Welcome back</h1>
+        <p class="sub">Sign in to continue rescuing food</p>
+
+        <label class="field">
+          <span>Email address</span>
+          <input id="loginEmail" type="email" autocomplete="email" placeholder="you@example.com">
+        </label>
+        <label class="field">
+          <span>Password</span>
+          <input id="loginPassword" type="password" placeholder="Minimum 6 characters">
+        </label>
+
+        <button class="btn btn-primary btn-block" data-action="login">Sign In</button>
+
+        <p class="auth-switch">New here? <button class="link-strong" data-action="go-register">Create an account</button></p>
+
+        <div class="demo-note">
+          <b>Demo mode:</b> no real backend needed. Any valid email and a 6+ character password works.
+        </div>
+      </div>
+
+      <div id="panel-register" class="hidden">
+        <h1 class="display">Create your account</h1>
+        <p class="sub">Join India's food rescue movement</p>
+
+        <label class="field"><span>Full name</span>
+          <input id="regName" type="text" autocomplete="name" placeholder="Your name"></label>
+        <label class="field"><span>Email address</span>
+          <input id="regEmail" type="email" autocomplete="email" placeholder="you@example.com"></label>
+        <label class="field"><span>Mobile number</span>
+          <input id="regPhone" type="tel" maxlength="10" inputmode="numeric" placeholder="10-digit number"></label>
+        <label class="field"><span>City</span>
+          <input id="regCity" type="text" placeholder="e.g. Chennai"></label>
+        <label class="field"><span>Password</span>
+          <input id="regPassword" type="password" placeholder="Minimum 6 characters"></label>
+        <label class="field"><span>Confirm password</span>
+          <input id="regConfirm" type="password" placeholder="Repeat password"></label>
+
+        <h2 class="role-heading">I want to join as</h2>
+        <div class="role-list">
+          <div class="role-card" data-action="role-select" data-role="DONOR">
+            <span class="role-ic">🏪</span>
+            <span class="role-txt"><b>Food Donor</b><small>Share surplus food from your restaurant, bakery, canteen, event or home.</small></span>
+          </div>
+          <div class="role-card" data-action="role-select" data-role="NGO">
+            <span class="role-ic">🤝</span>
+            <span class="role-txt"><b>NGO / Food Receiver</b><small>Find and claim nearby surplus food for your NGO or community kitchen.</small></span>
+          </div>
+          <div class="role-card" data-action="role-select" data-role="VOLUNTEER">
+            <span class="role-ic">🚲</span>
+            <span class="role-txt"><b>Volunteer</b><small>Pick up and deliver rescued food between donors and receivers.</small></span>
+          </div>
+          <div class="role-card" data-action="role-select" data-role="ADMIN">
+            <span class="role-ic">🛡️</span>
+            <span class="role-txt"><b>Admin</b><small>Verify NGOs, monitor rescues and keep the community safe.</small></span>
+          </div>
+        </div>
+
+        <button class="btn btn-primary btn-block" data-action="register">Create Account</button>
+        <p class="auth-switch">Already have an account? <button class="link-strong" data-action="go-login">Sign In</button></p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= MAIN ================= -->
+  <section id="view-main" class="view hidden">
+    <div id="pages">
+      <div id="page-home" class="page"></div>
+      <div id="page-discover" class="page hidden"></div>
+      <div id="page-rescues" class="page hidden"></div>
+      <div id="page-impact" class="page hidden"></div>
+      <div id="page-profile" class="page hidden"></div>
+    </div>
+
+    <nav class="bottom-nav" id="bottomNav">
+      <button class="nav-item active" data-action="nav" data-route="home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
+        <span>Home</span>
+      </button>
+      <button class="nav-item" data-action="nav" data-route="discover">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M16.24 7.76l-2.12 6.36-6.36 2.12 2.12-6.36z"/></svg>
+        <span>Discover</span>
+      </button>
+      <button class="nav-item" data-action="nav" data-route="rescues">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M9 13.5l2 2 4-4.5"/></svg>
+        <span>Rescues</span>
+      </button>
+      <button class="nav-item" data-action="nav" data-route="impact">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 6l-9.5 9.5-5-5L1 18"/><path d="M17 6h6v6"/></svg>
+        <span>Impact</span>
+      </button>
+      <button class="nav-item" data-action="nav" data-route="profile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        <span>Profile</span>
+      </button>
+    </nav>
+  </section>
+</div>
+
+<!-- ================= OVERLAY SCREENS ================= -->
+<div id="screen-detail"  class="screen hidden"></div>
+<div id="screen-create"  class="screen hidden"></div>
+<div id="screen-safety"  class="screen hidden"></div>
+<div id="screen-about"   class="screen hidden"></div>
+
+<!-- toast + modal -->
+<div id="toast" class="toast hidden"></div>
+<div id="modal" class="modal-backdrop hidden">
+  <div class="modal" id="modalBox"></div>
+</div>
+
+<noscript><p style="padding:24px;text-align:center;font-family:sans-serif">Food Rescue India needs JavaScript enabled to run.</p></noscript>
+
+<script src="./app.js"></script>
+</body>
+</html>
