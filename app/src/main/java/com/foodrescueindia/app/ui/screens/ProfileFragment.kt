@@ -79,7 +79,7 @@ class ProfileFragment : Fragment() {
         }
         binding.btnLogout.setOnClickListener {
             SessionManager.get(requireContext()).clear()
-            toast(getString(R.string.profile_logout_toast))
+            requireContext().toast(getString(R.string.profile_logout_toast))
             val intent = Intent(requireContext(), LoginActivity::class.java)
             intent.flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP
             startActivity(intent)
